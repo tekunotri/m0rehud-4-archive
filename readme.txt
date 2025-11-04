@@ -3,7 +3,7 @@ http://www.m0re.nocrits.com
 |m|O|r|e|h|u|d|4|
 +-+-+-+-+-+-+-+-+
 
-pick your resolution/closest to it and extract folders in it to x:\Steam\steamapps\<user name>\team fortress 2\tf
+pick your resolution/closest to it and extract folders in it to x:\Steam\steamapps\common\team fortress 2\tf
 
 works only with cl_hud_minmode 0
 
